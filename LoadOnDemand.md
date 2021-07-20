@@ -7,7 +7,7 @@ Autoload everything in the folder Defs_OnDemand depending if they're loaded or n
 <Operation Class="PatchOperation.LoadOnDemand"/>
 ```
 
-If RimWorld.Royalty is present, load from Defs_Extras the foloders A, B and C. Dump extra information in console.
+If RimWorld.Royalty is present, load from Defs_Extras the folders A, B and C. Dump extra information in console.
 ```xml
 <Operation Class="PatchOperation.LoadOnDemand">
     <mods>
