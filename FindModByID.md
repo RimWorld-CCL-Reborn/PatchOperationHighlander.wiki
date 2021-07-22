@@ -2,7 +2,7 @@ Just like its vanilla PatchOperationFindMod counterpart, executes the PatchOpera
 
 #### Examples:
 
-If the mod identified by `ccl.patchoperationhighlander` is active, from the given xpath replace deconstructible otherwise claimable.
+Basic usage. If the mod identified by `ccl.patchoperationhighlander` is active, from the given xpath replace deconstructible otherwise claimable.
 ```xml
 <Operation Class="PatchOperation.FindModByID">
   <mods>
