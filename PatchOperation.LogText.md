@@ -2,10 +2,11 @@ Writes text to console, very useful for debugging, don't understimate.
 
 #### Examples
 
-Basic usage:
+Basic usage, level can be Message, Warning (default) or Error:
 ```xml
 <Operation Class="PatchOperation.LogText">
   <value>Hello</value>
+  <level>Message</level>
 </Operation>
 ```
 
