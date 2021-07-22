@@ -23,7 +23,7 @@ Basic usage. If the mod identified by `ccl.patchoperationhighlander` is active, 
 </Operation>
 ```
 
-Same as above but with Context, performs much faster.
+Same as above but with Context.
 ```xml
 <Operation Class="PatchOperation.Context">
   <xpath>/Defs/ThingDef[@Name="NonDeconstructibleAncientBuildingBase"]</xpath>
