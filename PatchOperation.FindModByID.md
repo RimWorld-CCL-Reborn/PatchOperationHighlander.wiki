@@ -6,7 +6,7 @@ Basic usage. If the mod identified by `ccl.patchoperationhighlander` is active, 
 ```xml
 <Operation Class="PatchOperation.FindModByID">
   <mods>
-    <li>ccl.patchoperationhighlander</li>
+    <li>ccl.patchoperation.highlander</li>
   </mods>
   <match Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[@Name="NonDeconstructibleAncientBuildingBase"]/building/deconstructible</xpath>
@@ -30,7 +30,7 @@ Same as above but with Context.
   <operations>
     <li Class="PatchOperation.FindModByID">
       <mods>
-        <li>ccl.patchoperationhighlander</li>
+        <li>ccl.patchoperation.highlander</li>
       </mods>
       <match Class="PatchOperationReplace">
         <xpath>/building/deconstructible</xpath>
