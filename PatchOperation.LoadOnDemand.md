@@ -2,7 +2,7 @@ Given a set of mods and a set of folders, PatchOperationLoadOnDemand loads the d
 
 #### Examples:
 
-Autoload everything in the folder Defs_OnDemand depending if they're loaded or not.
+Autoload everything by ModID in the folder Defs_OnDemand depending if they're loaded or not.
 ```xml
 <Operation Class="PatchOperation.LoadOnDemand"/>
 ```
