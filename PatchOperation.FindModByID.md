@@ -33,13 +33,13 @@ Same as above but with Context.
         <li>ccl.patchoperation.highlander</li>
       </mods>
       <match Class="PatchOperationReplace">
-        <xpath>/building/deconstructible</xpath>
+        <xpath>/ThingDef/building/deconstructible</xpath>
         <value>
           <deconstructible>true</deconstructible>
         </value>
       </match>
       <nomatch Class="PatchOperationReplace">
-        <xpath>/building/claimable</xpath>
+        <xpath>/ThingDef/building/claimable</xpath>
         <value>
           <claimable>true</claimable>
         </value>
